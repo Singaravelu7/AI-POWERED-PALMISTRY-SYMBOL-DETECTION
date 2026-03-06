@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 11
+names: ['Breaks', 'Crosses', 'Downward lines', 'Tassels', 'Transverse lines', 'Triangle', 'Tridents', 'Upward lines', 'Vertical lines', 'chains', 'grilles']
+
+roboflow:
+  workspace: sachin-5bjtd
+  project: palm-symbols-new-d5rzw
+  version: 4
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/sachin-5bjtd/palm-symbols-new-d5rzw/dataset/4
